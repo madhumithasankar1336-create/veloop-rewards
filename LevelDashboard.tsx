@@ -20,3 +20,5 @@ import {
 
 import { useLevelDashboard } from './useLevelDashboard';
 import { ActivePanelTab, DashboardViewMode } from './level';
+export const LevelDashboard: React.FC = () => {
+};
