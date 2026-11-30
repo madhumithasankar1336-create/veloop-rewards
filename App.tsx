@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { LevelDashboard } from './pages/LevelDashboard/LevelDashboard';
+import { LevelDashboard } from './LevelDashboard';
 
 export default function App() {
   useEffect(() => {
